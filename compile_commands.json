@@ -1,0 +1,1500 @@
+[
+  {
+    "file": "chk/ft_isalnum.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "chk/ft_isalnum.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "chk/ft_isalpha.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "chk/ft_isalpha.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "chk/ft_isascii.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "chk/ft_isascii.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "chk/ft_isdigit.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "chk/ft_isdigit.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "chk/ft_isdir.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "chk/ft_isdir.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "chk/ft_isprint.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "chk/ft_isprint.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "chk/ft_isspace.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "chk/ft_isspace.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "chk/ft_placevalue.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "chk/ft_placevalue.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "chk/ft_wordcount.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "chk/ft_wordcount.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "chk/ft_wordlen.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "chk/ft_wordlen.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "cnv/ft_atoi.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "cnv/ft_atoi.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "cnv/ft_itoa.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "cnv/ft_itoa.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "bit/ft_swapendian.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "bit/ft_swapendian.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "bit/ft_swapnendian.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "bit/ft_swapnendian.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "bit/ft_swapendian64.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "bit/ft_swapendian64.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "bit/ft_swapnendian64.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "bit/ft_swapnendian64.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "get/ft_getopt.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "get/ft_getopt.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "get/ft_getstdin.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "get/ft_getstdin.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "get/ft_getnstdin.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "get/ft_getnstdin.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "get/ft_getwincols.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "get/ft_getwincols.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "get/get_next_line.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "get/get_next_line.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "lst/ft_lstadd.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "lst/ft_lstadd.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "lst/ft_lstdel.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "lst/ft_lstdel.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "lst/ft_lstdelone.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "lst/ft_lstdelone.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "lst/ft_lstiter.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "lst/ft_lstiter.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "lst/ft_lstmap.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "lst/ft_lstmap.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "lst/ft_lstnew.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "lst/ft_lstnew.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "mem/ft_bzero.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "mem/ft_bzero.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "mem/ft_calloc.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "mem/ft_calloc.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "mem/ft_memalloc.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "mem/ft_memalloc.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "mem/ft_memccpy.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "mem/ft_memccpy.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "mem/ft_memchr.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "mem/ft_memchr.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "mem/ft_memcmp.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "mem/ft_memcmp.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "mem/ft_memcpy.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "mem/ft_memcpy.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "mem/ft_memdel.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "mem/ft_memdel.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "mem/ft_memmove.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "mem/ft_memmove.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "mem/ft_memset.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "mem/ft_memset.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "mem/ft_realloc.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "mem/ft_realloc.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "put/ft_putchar.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "put/ft_putchar.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "put/ft_putchar_fd.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "put/ft_putchar_fd.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "put/ft_putendl.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "put/ft_putendl.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "put/ft_putendl_fd.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "put/ft_putendl_fd.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "put/ft_putnbr.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "put/ft_putnbr.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "put/ft_putnbr_fd.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "put/ft_putnbr_fd.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "put/ft_putstr.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "put/ft_putstr.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "put/ft_putstr_fd.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "put/ft_putstr_fd.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "put/ft_printmemory.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "put/ft_printmemory.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strcat.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strcat.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strccpy.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strccpy.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strcpy.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strcpy.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strchr.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strchr.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strclr.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strclr.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strcmp.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strcmp.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strdel.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strdel.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strdup.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strdup.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strequ.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strequ.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strinit.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strinit.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_striter.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_striter.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_striteri.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_striteri.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strjoin.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strjoin.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strlcat.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strlcat.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strlen.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strlen.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strlower.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strlower.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strmap.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strmap.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strmapi.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strmapi.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strncat.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strncat.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strncmp.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strncmp.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strncpy.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strncpy.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strndup.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strndup.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strnequ.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strnequ.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strnew.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strnew.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strnstr.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strnstr.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strrchr.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strrchr.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strrev.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strrev.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strsplit.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strsplit.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strstr.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strstr.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strsub.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strsub.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strtrim.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strtrim.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_strupper.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_strupper.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_tolower.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_tolower.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "str/ft_toupper.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "str/ft_toupper.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/src/dispatch.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/src/dispatch.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/src/ft_printf.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/src/ft_printf.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/src/get_opts.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/src/get_opts.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/src/pt_itoa_abs.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/src/pt_itoa_abs.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/src/pt_itoh.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/src/pt_itoh.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/src/pt_itoo.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/src/pt_itoo.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/src/pt_putwchar.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/src/pt_putwchar.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/src/pt_putwstr.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/src/pt_putwstr.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/src/pt_uitoa.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/src/pt_uitoa.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/src/pt_upval.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/src/pt_upval.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/src/pt_wcslen.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/src/pt_wcslen.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/type/d_s.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/type/d_s.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/type/d_us.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/type/d_us.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/type/d_p.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/type/d_p.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/type/d_d.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/type/d_d.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/type/d_ud.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/type/d_ud.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/type/d_o.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/type/d_o.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/type/d_uo.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/type/d_uo.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/type/d_u.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/type/d_u.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/type/d_uu.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/type/d_uu.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/type/d_x.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/type/d_x.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/type/d_ux.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/type/d_ux.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/type/d_c.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/type/d_c.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/type/d_uc.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/type/d_uc.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/type/d_percent.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/type/d_percent.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  },
+  {
+    "file": "ft_printf/type/d_b.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "ft_printf/type/d_b.c",
+      "-I",
+      "inc"
+    ],
+    "directory": "/home/henri/Projects/42/ft_ls/libft"
+  }
+]
