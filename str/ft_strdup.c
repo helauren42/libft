@@ -12,9 +12,10 @@
 
 #include "libft.h"
 
-char *ft_strdup(const char *src) {
-  char *str;
+char	*ft_strdup(const char *src)
+{
+	char	*str;
 
-  NULL_CHECK(!(str = (char *)ft_memalloc(ft_strlen(src) + 1)));
-  return (ft_strcpy(str, src));
+	NULL_CHECK(!(str = (char *)ft_memalloc(ft_strlen(src) + 1)));
+	return (ft_strcpy(str, src));
 }
