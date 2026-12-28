@@ -6,7 +6,7 @@
 /*   By: helauren <helauren@student.42.berlin>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/27 07:14:40 by helauren          #+#    #+#             */
-/*   Updated: 2026/12/27 15:14:54 by helauren         ###   ########.fr       */
+/*   Updated: 2026/12/29 00:22:10 by helauren         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,4 +45,14 @@ void	**ft_arr2d_append(void **arr2d, void *arr)
 		ret[original_len] = arr2d[original_len];
 	free(arr2d);
 	return (ret);
+}
+
+void	ft_arr2d_free(void **arr2d)
+{
+	int	i;
+
+	i = 0;
+	while (arr2d[i])
+		free(arr2d[i]);
+	free(arr2d);
 }
