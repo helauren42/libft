@@ -6,7 +6,7 @@
 /*   By: helauren <helauren@student.42.berlin>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/27 07:14:40 by helauren          #+#    #+#             */
-/*   Updated: 2026/12/29 00:22:10 by helauren         ###   ########.fr       */
+/*   Updated: 2026/12/29 17:24:02 by helauren         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,6 +53,9 @@ void	ft_arr2d_free(void **arr2d)
 
 	i = 0;
 	while (arr2d[i])
+	{
 		free(arr2d[i]);
+		i++;
+	}
 	free(arr2d);
 }
