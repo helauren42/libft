@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   pt_itoh.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jochang <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: helauren <helauren@student.42.berlin>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2018/08/16 15:05:25 by jochang           #+#    #+#             */
-/*   Updated: 2018/08/22 16:29:05 by jochang          ###   ########.fr       */
+/*   Created: 2026/12/29 17:21:12 by helauren          #+#    #+#             */
+/*   Updated: 2026/12/29 17:21:13 by helauren         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ char	*pt_itoh(uint64_t n, int caps)
 	char	*s;
 	char	*hex;
 
-	NULL_CHECK(!(s = (char*)ft_strnew(8)));
+	NULL_CHECK(!(s = (char *)ft_strnew(8)));
 	hex = (caps ? "0123456789ABCDEF" : "0123456789abcdef");
 	i = (n == 0 ? 1 : 0);
 	if (n == 0)

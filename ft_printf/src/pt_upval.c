@@ -3,18 +3,18 @@
 /*                                                        :::      ::::::::   */
 /*   pt_upval.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jochang <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: helauren <helauren@student.42.berlin>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2018/04/23 23:20:03 by jochang           #+#    #+#             */
-/*   Updated: 2018/08/20 13:18:20 by jochang          ###   ########.fr       */
+/*   Created: 2026/12/29 17:21:29 by helauren          #+#    #+#             */
+/*   Updated: 2026/12/29 17:21:30 by helauren         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-int		pt_upval(uint64_t n)
+int	pt_upval(uint64_t n)
 {
-	int count;
+	int	count;
 
 	count = 0;
 	if (!n)

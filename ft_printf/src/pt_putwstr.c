@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   pt_putwstr.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jochang <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: helauren <helauren@student.42.berlin>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2018/08/21 21:50:35 by jochang           #+#    #+#             */
-/*   Updated: 2018/08/21 22:11:50 by jochang          ###   ########.fr       */
+/*   Created: 2026/12/29 17:21:22 by helauren          #+#    #+#             */
+/*   Updated: 2026/12/29 17:21:22 by helauren         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 void	pt_putwstr(wchar_t *s)
 {
-	int		i;
+	int	i;
 
 	i = 0;
 	while (s[i])

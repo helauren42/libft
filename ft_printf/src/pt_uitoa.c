@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   pt_uitoa.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jochang <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: helauren <helauren@student.42.berlin>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2018/04/23 23:11:46 by jochang           #+#    #+#             */
-/*   Updated: 2018/08/20 13:18:44 by jochang          ###   ########.fr       */
+/*   Created: 2026/12/29 17:21:26 by helauren          #+#    #+#             */
+/*   Updated: 2026/12/29 17:21:26 by helauren         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ char	*pt_uitoa(uint64_t n)
 	int		len;
 
 	len = pt_upval(n);
-	str = (char*)ft_strnew(len + 1);
+	str = (char *)ft_strnew(len + 1);
 	NULL_CHECK(!str);
 	IF_TRUE(n == 0, str[0] = '0');
 	len--;

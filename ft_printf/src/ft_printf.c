@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_printf.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jochang <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: helauren <helauren@student.42.berlin>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2018/08/10 19:49:46 by jochang           #+#    #+#             */
-/*   Updated: 2018/08/22 20:50:46 by jochang          ###   ########.fr       */
+/*   Created: 2026/12/29 17:20:55 by helauren          #+#    #+#             */
+/*   Updated: 2026/12/29 17:20:56 by helauren         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,10 +35,10 @@ static int	normal(char **str)
 	return (1);
 }
 
-int			ft_printf(char *str, ...)
+int	ft_printf(char *str, ...)
 {
 	int		count;
-	va_list ap;
+	va_list	ap;
 
 	va_start(ap, str);
 	count = 0;

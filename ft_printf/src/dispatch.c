@@ -3,30 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   dispatch.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jochang <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: helauren <helauren@student.42.berlin>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2018/08/10 19:51:47 by jochang           #+#    #+#             */
-/*   Updated: 2018/08/22 19:27:31 by jochang          ###   ########.fr       */
+/*   Created: 2026/12/29 17:20:42 by helauren          #+#    #+#             */
+/*   Updated: 2026/12/29 17:20:46 by helauren         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../inc/ft_printf.h"
 
-const t_dispatch	g_select[] = {
-	{'s', &d_s},
-	{'S', &d_us},
-	{'p', &d_p},
-	{'d', &d_d},
-	{'D', &d_ud},
-	{'i', &d_d},
-	{'o', &d_o},
-	{'O', &d_uo},
-	{'u', &d_u},
-	{'U', &d_uu},
-	{'x', &d_x},
-	{'X', &d_ux},
-	{'c', &d_c},
-	{'C', &d_uc},
-	{'%', &d_percent},
-	{'b', &d_b}
-};
+const t_dispatch	g_select[] = {{'s', &d_s}, {'S', &d_us}, {'p', &d_p}, {'d',
+		&d_d}, {'D', &d_ud}, {'i', &d_d}, {'o', &d_o}, {'O', &d_uo}, {'u',
+		&d_u}, {'U', &d_uu}, {'x', &d_x}, {'X', &d_ux}, {'c', &d_c}, {'C',
+		&d_uc}, {'%', &d_percent}, {'b', &d_b}};

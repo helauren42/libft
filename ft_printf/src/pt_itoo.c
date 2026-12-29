@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   pt_itoo.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jochang <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: helauren <helauren@student.42.berlin>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2018/08/22 14:27:35 by jochang           #+#    #+#             */
-/*   Updated: 2018/08/22 14:39:27 by jochang          ###   ########.fr       */
+/*   Created: 2026/12/29 17:21:15 by helauren          #+#    #+#             */
+/*   Updated: 2026/12/29 17:21:16 by helauren         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ char	*pt_itoo(uint64_t n)
 	char	*s;
 	char	*oct;
 
-	NULL_CHECK(!(s = (char*)ft_strnew(12)));
+	NULL_CHECK(!(s = (char *)ft_strnew(12)));
 	oct = "01234567";
 	i = (n == 0 ? 1 : 0);
 	if (n == 0)

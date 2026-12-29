@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   pt_itoa_abs.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jochang <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: helauren <helauren@student.42.berlin>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2018/04/23 23:11:46 by jochang           #+#    #+#             */
-/*   Updated: 2018/08/14 16:27:37 by jochang          ###   ########.fr       */
+/*   Created: 2026/12/29 17:21:09 by helauren          #+#    #+#             */
+/*   Updated: 2026/12/29 17:21:10 by helauren         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ char	*pt_itoa_abs(int64_t n)
 
 	sign = (n >= 0 ? 1 : -1);
 	len = ft_placevalue(n);
-	str = (char*)ft_strnew(len + 1);
+	str = (char *)ft_strnew(len + 1);
 	NULL_CHECK(!str);
 	IF_TRUE(n == 0, str[0] = '0');
 	len--;

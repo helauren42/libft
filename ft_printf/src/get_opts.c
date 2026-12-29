@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   get_opts.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jochang <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: helauren <helauren@student.42.berlin>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2018/08/10 19:50:44 by jochang           #+#    #+#             */
-/*   Updated: 2018/08/22 16:34:24 by jochang          ###   ########.fr       */
+/*   Created: 2026/12/29 17:21:00 by helauren          #+#    #+#             */
+/*   Updated: 2026/12/29 17:21:01 by helauren         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 static t_flags	get_flags(char **str)
 {
-	t_flags flags;
+	t_flags	flags;
 
 	flags.pound = 0;
 	flags.zero = 0;
@@ -105,9 +105,9 @@ static uint32_t	get_length(char **str)
 	return (l);
 }
 
-t_opts			get_opts(char **str, va_list ap)
+t_opts	get_opts(char **str, va_list ap)
 {
-	t_opts opts;
+	t_opts	opts;
 
 	opts.flags = get_flags(str);
 	opts.width = get_width(str, ap);

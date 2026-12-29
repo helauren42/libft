@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   pt_wcslen.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jochang <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: helauren <helauren@student.42.berlin>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2018/08/12 20:37:39 by jochang           #+#    #+#             */
-/*   Updated: 2018/08/21 21:50:14 by jochang          ###   ########.fr       */
+/*   Created: 2026/12/29 17:21:33 by helauren          #+#    #+#             */
+/*   Updated: 2026/12/29 17:21:33 by helauren         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-size_t		pt_wcslen(wchar_t *s)
+size_t	pt_wcslen(wchar_t *s)
 {
 	size_t	i;
 
