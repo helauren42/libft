@@ -6,7 +6,7 @@
 #    By: helauren <helauren@student.42.berlin>      +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/27 07:10:40 by helauren          #+#    #+#              #
-#    Updated: 2026/12/27 07:38:36 by helauren         ###   ########.fr        #
+#    Updated: 2026/12/29 17:23:22 by helauren         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -131,6 +131,10 @@ PRINTF = ft_printf/src/dispatch.c \
 
 SRC = $(ARR) $(BIT) $(CHK) $(CNV) $(GET) $(LST) $(MEM) $(PUT) $(STR) $(PRINTF)
 INC = inc
+HDR = $(INC)/ft_printf.h \
+	$(INC)/get_next_line.h \
+	$(INC)/libft.h \
+	$(INC)/macro.h
 OBJ = *.o
 
 CC = gcc
@@ -139,7 +143,7 @@ CFLAGS = -Wall -Wextra -Werror
 .PHONY: all
 all: $(NAME)
 
-$(NAME):
+$(NAME): $(SRC) $(HDR)
 	@echo "\033[32mmaking libft...\033[0m"
 	@$(CC) $(CFLAGS) -c $(SRC) -I $(INC)
 	@ar rc $(NAME) $(OBJ)
