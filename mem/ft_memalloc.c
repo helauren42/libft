@@ -12,10 +12,11 @@
 
 #include "libft.h"
 
-void *ft_memalloc(size_t size) {
-  void *temp;
+void	*ft_memalloc(size_t size)
+{
+	void	*temp;
 
-  NULL_CHECK(!(temp = (void *)malloc(size)));
-  ft_bzero(temp, size);
-  return (temp);
+	NULL_CHECK(!(temp = (void *)malloc(size)));
+	ft_bzero(temp, size);
+	return (temp);
 }

@@ -12,14 +12,15 @@
 
 #include "libft.h"
 
-char *ft_strrchr(const char *s, int c) {
-  int i;
+char	*ft_strrchr(const char *s, int c)
+{
+	int	i;
 
-  i = ft_strlen(s);
-  if (!c)
-    return ((char *)(s + i));
-  while (i--)
-    if (s[i] == c)
-      return ((char *)&s[i]);
-  return (NULL);
+	i = ft_strlen(s);
+	if (!c)
+		return ((char *)(s + i));
+	while (i--)
+		if (s[i] == c)
+			return ((char *)&s[i]);
+	return (NULL);
 }

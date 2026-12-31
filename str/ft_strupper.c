@@ -12,14 +12,15 @@
 
 #include "libft.h"
 
-char *ft_strupper(const char *src) {
-  int i;
-  char *str;
+char	*ft_strupper(const char *src)
+{
+	int		i;
+	char	*str;
 
-  i = -1;
-  str = ft_strdup(src);
-  while (str[++i])
-    if (str[i] >= 'a' && str[i] <= 'z')
-      str[i] = TO_UPPER(str[i]);
-  return (str);
+	i = -1;
+	str = ft_strdup(src);
+	while (str[++i])
+		if (str[i] >= 'a' && str[i] <= 'z')
+			str[i] = TO_UPPER(str[i]);
+	return (str);
 }

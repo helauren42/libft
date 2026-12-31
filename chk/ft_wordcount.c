@@ -12,16 +12,17 @@
 
 #include "libft.h"
 
-int ft_wordcount(char const *s, char const c) {
-  int count;
-  int i;
+int	ft_wordcount(char const *s, char const c)
+{
+	int	count;
+	int	i;
 
-  count = 0;
-  i = -1;
-  ZERO_CHECK(!s);
-  if (c < 32)
-    return (1);
-  while (s[++i])
-    IF_TRUE(s[i] != c && (i == 0 || s[i - 1] == c), count++);
-  return (count);
+	count = 0;
+	i = -1;
+	ZERO_CHECK(!s);
+	if (c < 32)
+		return (1);
+	while (s[++i])
+		IF_TRUE(s[i] != c && (i == 0 || s[i - 1] == c), count++);
+	return (count);
 }

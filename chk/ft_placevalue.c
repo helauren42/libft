@@ -12,13 +12,15 @@
 
 #include "libft.h"
 
-int ft_placevalue(int64_t n) {
-  int count;
+int	ft_placevalue(int64_t n)
+{
+	int	count;
 
-  count = n ? 0 : 1;
-  while (n) {
-    n /= 10;
-    count++;
-  }
-  return (count);
+	count = n ? 0 : 1;
+	while (n)
+	{
+		n /= 10;
+		count++;
+	}
+	return (count);
 }

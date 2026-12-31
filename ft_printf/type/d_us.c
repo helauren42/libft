@@ -14,8 +14,8 @@
 
 static void	error_check(t_opts opts)
 {
-	if (opts.flags.pound + opts.flags.zero +
-		opts.flags.plus + opts.flags.space > 0)
+	if (opts.flags.pound + opts.flags.zero + opts.flags.plus
+		+ opts.flags.space > 0)
 	{
 		ft_putstr("error: undefined behavior\n");
 		exit(1);
@@ -29,7 +29,7 @@ static void	error_check(t_opts opts)
 
 static void	pt_putspaces(int size)
 {
-	int		i;
+	int	i;
 
 	i = 0;
 	while (i++ < size)
@@ -45,13 +45,13 @@ static void	padding(wchar_t *s, int size, int len, int left_align)
 		pt_putspaces(size - len);
 }
 
-int			d_us(t_opts opts, va_list ap)
+int	d_us(t_opts opts, va_list ap)
 {
 	wchar_t		*w;
 	uint32_t	len;
 
 	error_check(opts);
-	if (!(w = va_arg(ap, wchar_t*)))
+	if (!(w = va_arg(ap, wchar_t *)))
 	{
 		write(1, "(null)", 6);
 		return (6);

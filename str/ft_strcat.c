@@ -12,17 +12,18 @@
 
 #include "libft.h"
 
-char *ft_strcat(char *s1, const char *s2) {
-  size_t i;
-  size_t k;
+char	*ft_strcat(char *s1, const char *s2)
+{
+	size_t	i;
+	size_t	k;
 
-  NULL_CHECK(!s1 || !s2);
-  i = 0;
-  k = 0;
-  while (s1[i])
-    i++;
-  while (s2[k])
-    s1[i++] = s2[k++];
-  s1[i] = '\0';
-  return (s1);
+	NULL_CHECK(!s1 || !s2);
+	i = 0;
+	k = 0;
+	while (s1[i])
+		i++;
+	while (s2[k])
+		s1[i++] = s2[k++];
+	s1[i] = '\0';
+	return (s1);
 }

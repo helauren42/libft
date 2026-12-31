@@ -12,14 +12,15 @@
 
 #include "libft.h"
 
-char *ft_strlower(const char *src) {
-  int i;
-  char *str;
+char	*ft_strlower(const char *src)
+{
+	int		i;
+	char	*str;
 
-  i = -1;
-  str = ft_strdup(src);
-  while (str[++i])
-    if (str[i] >= 'A' && str[i] <= 'Z')
-      str[i] = TO_LOWER(str[i]);
-  return (str);
+	i = -1;
+	str = ft_strdup(src);
+	while (str[++i])
+		if (str[i] >= 'A' && str[i] <= 'Z')
+			str[i] = TO_LOWER(str[i]);
+	return (str);
 }

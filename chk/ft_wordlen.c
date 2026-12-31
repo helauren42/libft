@@ -10,11 +10,12 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-int ft_wordlen(char const *s, char const c) {
-  int i;
+int	ft_wordlen(char const *s, char const c)
+{
+	int	i;
 
-  i = 0;
-  while (s[i] != c && s[i])
-    i++;
-  return (i);
+	i = 0;
+	while (s[i] != c && s[i])
+		i++;
+	return (i);
 }

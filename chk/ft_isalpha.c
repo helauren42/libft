@@ -12,4 +12,7 @@
 
 #include "libft.h"
 
-int ft_isalpha(int c) { return (IS_ALPHA(c)); }
+int	ft_isalpha(int c)
+{
+	return (IS_ALPHA(c));
+}

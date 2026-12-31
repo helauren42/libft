@@ -12,12 +12,13 @@
 
 #include "libft.h"
 
-void ft_bzero(void *str, size_t n) {
-  size_t i;
-  uint8_t *src;
+void	ft_bzero(void *str, size_t n)
+{
+	size_t	i;
+	uint8_t	*src;
 
-  i = 0;
-  src = str;
-  while (i < n)
-    src[i++] = 0;
+	i = 0;
+	src = str;
+	while (i < n)
+		src[i++] = 0;
 }

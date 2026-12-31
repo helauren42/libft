@@ -14,8 +14,8 @@
 
 static void	error_check(t_opts opts)
 {
-	if ((opts.flags.pound + opts.flags.zero +
-		opts.flags.plus + opts.flags.space) != 0)
+	if ((opts.flags.pound + opts.flags.zero + opts.flags.plus
+			+ opts.flags.space) != 0)
 	{
 		ft_putstr("error: undefined behavior");
 		exit(1);
@@ -38,7 +38,7 @@ static char	*convert(uint64_t p)
 	char	*s;
 	char	*hex;
 
-	NULL_CHECK(!(s = (char*)ft_strnew(14)));
+	NULL_CHECK(!(s = (char *)ft_strnew(14)));
 	hex = "0123456789abcdef";
 	s[0] = '0';
 	s[1] = 'x';
@@ -69,7 +69,7 @@ static char	*padding(char *s, t_opts opts)
 	return (str);
 }
 
-int			d_p(t_opts opts, va_list ap)
+int	d_p(t_opts opts, va_list ap)
 {
 	uint64_t	p;
 	char		*s;

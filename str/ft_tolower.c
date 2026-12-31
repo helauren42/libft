@@ -12,4 +12,7 @@
 
 #include "libft.h"
 
-int ft_tolower(int c) { return (TO_LOWER(c)); }
+int	ft_tolower(int c)
+{
+	return (TO_LOWER(c));
+}

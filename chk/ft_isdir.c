@@ -12,10 +12,11 @@
 
 #include "libft.h"
 
-int ft_isdir(const char *path) {
-  struct stat statbuf;
+int	ft_isdir(const char *path)
+{
+	struct stat	statbuf;
 
-  if (stat(path, &statbuf) != 0)
-    return (0);
-  return (S_ISDIR(statbuf.st_mode));
+	if (stat(path, &statbuf) != 0)
+		return (0);
+	return (S_ISDIR(statbuf.st_mode));
 }

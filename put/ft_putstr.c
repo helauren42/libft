@@ -12,4 +12,7 @@
 
 #include "libft.h"
 
-void ft_putstr(char const *s) { IF_EXISTS(s, write(1, s, ft_strlen(s))); }
+void	ft_putstr(char const *s)
+{
+	IF_EXISTS(s, write(1, s, ft_strlen(s)));
+}

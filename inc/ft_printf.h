@@ -23,11 +23,11 @@
 
 typedef struct s_flags
 {
-	uint32_t			pound : 1;
-	uint32_t			zero : 1;
-	uint32_t			minus : 1;
-	uint32_t			plus : 1;
-	uint32_t			space : 1;
+	uint32_t pound : 1;
+	uint32_t zero : 1;
+	uint32_t minus : 1;
+	uint32_t plus : 1;
+	uint32_t space : 1;
 }						t_flags;
 
 typedef struct s_opts

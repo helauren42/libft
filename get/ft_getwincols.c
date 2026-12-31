@@ -12,9 +12,10 @@
 
 #include "libft.h"
 
-int ft_getwincols(void) {
-  struct winsize size;
+int	ft_getwincols(void)
+{
+	struct winsize	size;
 
-  ioctl(STDOUT_FILENO, TIOCGWINSZ, &size);
-  return (size.ws_col);
+	ioctl(STDOUT_FILENO, TIOCGWINSZ, &size);
+	return (size.ws_col);
 }

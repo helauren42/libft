@@ -12,4 +12,7 @@
 
 #include "libft.h"
 
-int ft_isalnum(int c) { return (IS_ALNUM(c)); }
+int	ft_isalnum(int c)
+{
+	return (IS_ALNUM(c));
+}

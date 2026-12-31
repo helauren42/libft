@@ -12,14 +12,16 @@
 
 #include "libft.h"
 
-void *ft_realloc(void *ptr, size_t size) {
-  char *tmp;
+void	*ft_realloc(void *ptr, size_t size)
+{
+	char	*tmp;
 
-  if (!(tmp = (char *)ft_memalloc(size)))
-    return (ptr);
-  if (ptr) {
-    ft_memcpy(tmp, ptr, size);
-    free(ptr);
-  }
-  return (tmp);
+	if (!(tmp = (char *)ft_memalloc(size)))
+		return (ptr);
+	if (ptr)
+	{
+		ft_memcpy(tmp, ptr, size);
+		free(ptr);
+	}
+	return (tmp);
 }

@@ -12,17 +12,16 @@
 
 #include "../inc/ft_printf.h"
 
-static void		error_check(t_opts opts)
+static void	error_check(t_opts opts)
 {
 	if (opts.flags.pound != 0)
 	{
 		ft_putstr("error: undefined behavior\n");
 		exit(1);
 	}
-	if (opts.length != 104 && opts.length != 208 &&
-		opts.length != 108 && opts.length != 216 &&
-		opts.length != 106 && opts.length != 122 &&
-		opts.length != 0)
+	if (opts.length != 104 && opts.length != 208 && opts.length != 108
+		&& opts.length != 216 && opts.length != 106 && opts.length != 122
+		&& opts.length != 0)
 	{
 		ft_putstr("error: undefined behavior\n");
 		exit(1);
@@ -45,7 +44,7 @@ static int64_t	get_num(uint32_t length, va_list ap)
 	return (n);
 }
 
-static char		*pad_precision(char *s, int n, int precision)
+static char	*pad_precision(char *s, int n, int precision)
 {
 	int		len;
 	char	*str;
@@ -53,7 +52,7 @@ static char		*pad_precision(char *s, int n, int precision)
 	len = ft_strlen(s);
 	if (len >= precision && !(precision == 0 && n == 0))
 		return (s);
-	NULL_CHECK(!(str = (char*)ft_memalloc(precision + 1)));
+	NULL_CHECK(!(str = (char *)ft_memalloc(precision + 1)));
 	str = ft_memset(str, '0', precision);
 	str[precision] = '\0';
 	if (precision > len)
@@ -62,7 +61,7 @@ static char		*pad_precision(char *s, int n, int precision)
 	return (str);
 }
 
-static char		*padding(char *s, t_opts opts, int neg)
+static char	*padding(char *s, t_opts opts, int neg)
 {
 	char	*str;
 	int		len;
@@ -70,7 +69,7 @@ static char		*padding(char *s, t_opts opts, int neg)
 
 	len = ft_strlen(s) + ((neg || opts.flags.plus || opts.flags.space) ? 1 : 0);
 	len = ((uint32_t)len > opts.width ? len : (int)opts.width);
-	NULL_CHECK(!(str = (char*)ft_memalloc(len + 1)));
+	NULL_CHECK(!(str = (char *)ft_memalloc(len + 1)));
 	ft_memset(str, (opts.flags.zero && opts.precision == -1 ? '0' : ' '), len);
 	str[len] = '\0';
 	l = ft_strlen(s);
@@ -88,7 +87,7 @@ static char		*padding(char *s, t_opts opts, int neg)
 	return (str);
 }
 
-int				d_d(t_opts opts, va_list ap)
+int	d_d(t_opts opts, va_list ap)
 {
 	int64_t	n;
 	char	*s;

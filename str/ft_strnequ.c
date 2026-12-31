@@ -12,6 +12,7 @@
 
 #include "libft.h"
 
-int ft_strnequ(char const *s1, char const *s2, size_t n) {
-  return ((s1 && s2 && !ft_strncmp(s1, s2, n)) ? 1 : 0);
+int	ft_strnequ(char const *s1, char const *s2, size_t n)
+{
+	return ((s1 && s2 && !ft_strncmp(s1, s2, n)) ? 1 : 0);
 }

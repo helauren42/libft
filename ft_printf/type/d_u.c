@@ -12,17 +12,16 @@
 
 #include "../inc/ft_printf.h"
 
-static void		error_check(t_opts opts)
+static void	error_check(t_opts opts)
 {
 	if (opts.flags.pound != 0)
 	{
 		ft_putstr("error: undefined behavior\n");
 		exit(1);
 	}
-	if (opts.length != 104 && opts.length != 208 &&
-		opts.length != 108 && opts.length != 216 &&
-		opts.length != 106 && opts.length != 122 &&
-		opts.length != 0)
+	if (opts.length != 104 && opts.length != 208 && opts.length != 108
+		&& opts.length != 216 && opts.length != 106 && opts.length != 122
+		&& opts.length != 0)
 	{
 		ft_putstr("error: undefined behavior\n");
 		exit(1);
@@ -45,7 +44,7 @@ static uint64_t	get_num(uint32_t length, va_list ap)
 	return (n);
 }
 
-static char		*pad_precision(char *s, uint64_t n, int precision)
+static char	*pad_precision(char *s, uint64_t n, int precision)
 {
 	int		len;
 	char	*str;
@@ -53,7 +52,7 @@ static char		*pad_precision(char *s, uint64_t n, int precision)
 	len = ft_strlen(s);
 	if (len >= precision && !(precision == 0 && n == 0))
 		return (s);
-	NULL_CHECK(!(str = (char*)ft_strnew(precision)));
+	NULL_CHECK(!(str = (char *)ft_strnew(precision)));
 	str = ft_memset(str, '0', precision);
 	str[precision] = '\0';
 	if (precision > len)
@@ -62,7 +61,7 @@ static char		*pad_precision(char *s, uint64_t n, int precision)
 	return (str);
 }
 
-static char		*padding(char *s, t_opts opts)
+static char	*padding(char *s, t_opts opts)
 {
 	char	*str;
 	int		len;
@@ -70,9 +69,8 @@ static char		*padding(char *s, t_opts opts)
 
 	len = ft_strlen(s) + ((opts.flags.plus || opts.flags.space) ? 1 : 0);
 	len = ((uint32_t)len > opts.width ? len : (int)opts.width);
-	NULL_CHECK(!(str = (char*)ft_strnew(len)));
-	ft_memset(str, ((opts.flags.zero && !opts.flags.minus) ?
-				'0' : ' '), len);
+	NULL_CHECK(!(str = (char *)ft_strnew(len)));
+	ft_memset(str, ((opts.flags.zero && !opts.flags.minus) ? '0' : ' '), len);
 	str[len] = '\0';
 	l = ft_strlen(s);
 	if (opts.flags.minus)
@@ -83,7 +81,7 @@ static char		*padding(char *s, t_opts opts)
 	return (str);
 }
 
-int				d_u(t_opts opts, va_list ap)
+int	d_u(t_opts opts, va_list ap)
 {
 	uint64_t	n;
 	char		*s;

@@ -12,7 +12,7 @@
 
 #include "../inc/ft_printf.h"
 
-int		d_percent(t_opts opts, va_list ap)
+int	d_percent(t_opts opts, va_list ap)
 {
 	(void)opts;
 	(void)ap;

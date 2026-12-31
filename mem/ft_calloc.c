@@ -12,12 +12,13 @@
 
 #include "libft.h"
 
-void *ft_calloc(int nelements, int size) {
-  void *mem;
+void	*ft_calloc(int nelements, int size)
+{
+	void	*mem;
 
-  mem = malloc(nelements * size);
-  if (!mem)
-    return (NULL);
-  ft_bzero(mem, nelements * size);
-  return (mem);
+	mem = malloc(nelements * size);
+	if (!mem)
+		return (NULL);
+	ft_bzero(mem, nelements * size);
+	return (mem);
 }

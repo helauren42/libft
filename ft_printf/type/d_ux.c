@@ -12,7 +12,7 @@
 
 #include "../inc/ft_printf.h"
 
-static void		error_check(t_opts opts)
+static void	error_check(t_opts opts)
 {
 	(void)opts;
 }
@@ -33,13 +33,13 @@ static uint64_t	get_num(uint32_t length, va_list ap)
 	return (n);
 }
 
-static char		*pound(char *s)
+static char	*pound(char *s)
 {
 	int		len;
 	char	*str;
 
 	len = ft_strlen(s);
-	NULL_CHECK(!(str = (char*)ft_strnew(len + 2)));
+	NULL_CHECK(!(str = (char *)ft_strnew(len + 2)));
 	str[0] = '0';
 	str[1] = 'X';
 	ft_strncpy(&str[2], s, len);
@@ -47,11 +47,11 @@ static char		*pound(char *s)
 	return (str);
 }
 
-static char		*padding(char *s, int len, t_opts opts)
+static char	*padding(char *s, int len, t_opts opts)
 {
 	char	*str;
 
-	NULL_CHECK(!(str = (char*)ft_strnew(opts.width)));
+	NULL_CHECK(!(str = (char *)ft_strnew(opts.width)));
 	ft_memset(str, ' ', opts.width);
 	if (opts.flags.minus)
 		ft_strncpy(str, s, len);
@@ -61,7 +61,7 @@ static char		*padding(char *s, int len, t_opts opts)
 	return (str);
 }
 
-int				d_ux(t_opts opts, va_list ap)
+int	d_ux(t_opts opts, va_list ap)
 {
 	uint64_t	n;
 	char		*s;

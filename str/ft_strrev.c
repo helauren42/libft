@@ -12,16 +12,18 @@
 
 #include "libft.h"
 
-char *ft_strrev(char *str) {
-  int i;
-  int k;
+char	*ft_strrev(char *str)
+{
+	int	i;
+	int	k;
 
-  i = -1;
-  k = ft_strlen(str);
-  while (++i < --k) {
-    str[i] ^= str[k];
-    str[k] ^= str[i];
-    str[i] ^= str[k];
-  }
-  return (str);
+	i = -1;
+	k = ft_strlen(str);
+	while (++i < --k)
+	{
+		str[i] ^= str[k];
+		str[k] ^= str[i];
+		str[i] ^= str[k];
+	}
+	return (str);
 }

@@ -12,4 +12,7 @@
 
 #include "libft.h"
 
-int ft_toupper(int c) { return (TO_UPPER(c)); }
+int	ft_toupper(int c)
+{
+	return (TO_UPPER(c));
+}

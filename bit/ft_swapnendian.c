@@ -12,11 +12,12 @@
 
 #include "libft.h"
 
-uint32_t *ft_swapnendian(uint32_t *arr, int n) {
-  int i;
+uint32_t	*ft_swapnendian(uint32_t *arr, int n)
+{
+	int	i;
 
-  i = -1;
-  while (++i < n)
-    arr[i] = ft_swapendian(arr[i]);
-  return (arr);
+	i = -1;
+	while (++i < n)
+		arr[i] = ft_swapendian(arr[i]);
+	return (arr);
 }

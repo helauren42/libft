@@ -12,4 +12,7 @@
 
 #include "libft.h"
 
-int ft_isascii(int c) { return (IS_ASCII(c)); }
+int	ft_isascii(int c)
+{
+	return (IS_ASCII(c));
+}

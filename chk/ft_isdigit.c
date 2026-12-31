@@ -12,4 +12,7 @@
 
 #include "libft.h"
 
-int ft_isdigit(int c) { return (IS_DIGIT(c)); }
+int	ft_isdigit(int c)
+{
+	return (IS_DIGIT(c));
+}

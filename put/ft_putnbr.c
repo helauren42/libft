@@ -12,9 +12,10 @@
 
 #include "libft.h"
 
-void ft_putnbr(int n) {
-  IF_TRUE(n < 0, ft_putchar('-'));
-  n *= (n > 0 ? -1 : 1);
-  IF_TRUE(n <= -10, ft_putnbr(-(n / 10)));
-  ft_putchar('0' - n % 10);
+void	ft_putnbr(int n)
+{
+	IF_TRUE(n < 0, ft_putchar('-'));
+	n *= (n > 0 ? -1 : 1);
+	IF_TRUE(n <= -10, ft_putnbr(-(n / 10)));
+	ft_putchar('0' - n % 10);
 }

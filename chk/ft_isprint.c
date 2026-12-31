@@ -12,4 +12,7 @@
 
 #include "libft.h"
 
-int ft_isprint(int c) { return (IS_PRINT(c)); }
+int	ft_isprint(int c)
+{
+	return (IS_PRINT(c));
+}

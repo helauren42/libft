@@ -14,8 +14,8 @@
 
 static void	error_check(t_opts opts)
 {
-	if (opts.flags.pound + opts.flags.zero +
-		opts.flags.plus + opts.flags.space > 0)
+	if (opts.flags.pound + opts.flags.zero + opts.flags.plus
+		+ opts.flags.space > 0)
 	{
 		ft_putstr("error: undefined behavior\n");
 		exit(1);
@@ -31,7 +31,7 @@ static char	*padding(char *s, int size, int len, int left_align)
 {
 	char	*str;
 
-	NULL_CHECK(!(str = (char*)ft_memalloc(size + 1)));
+	NULL_CHECK(!(str = (char *)ft_memalloc(size + 1)));
 	ft_memset(str, ' ', size);
 	str[size] = '\0';
 	if (left_align)
@@ -42,7 +42,7 @@ static char	*padding(char *s, int size, int len, int left_align)
 	return (str);
 }
 
-int			d_s(t_opts opts, va_list ap)
+int	d_s(t_opts opts, va_list ap)
 {
 	char	*s;
 	int		len;
