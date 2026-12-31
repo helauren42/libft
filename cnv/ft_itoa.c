@@ -6,7 +6,7 @@
 /*   By: helauren <helauren@student.42.berlin>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/27 07:04:01 by helauren          #+#    #+#             */
-/*   Updated: 2026/12/27 07:04:01 by helauren         ###   ########.fr       */
+/*   Updated: 2026/12/31 19:46:14 by helauren         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,6 @@ char	*ft_itoa(int64_t n)
 	sign = (n >= 0 ? 1 : -1);
 	len = ft_placevalue(n) + (sign >= 0 ? 0 : 1);
 	str = (char *)ft_strnew(len + 1);
-	NULL_CHECK(!str);
 	IF_TRUE(n == 0, str[0] = '0');
 	len--;
 	while (n)
